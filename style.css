@@ -1,0 +1,304 @@
+/* GENERAL WEBSITE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #263445;
+    background-color: #ffffff;
+    line-height: 1.7;
+}
+
+/* WEBSITE HEADER */
+
+header {
+    background-color: #142b49;
+    color: white;
+    padding: 25px 8%;
+    text-align: center;
+}
+
+header h1 {
+    letter-spacing: 3px;
+    font-size: 26px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d6b875;
+}
+
+/* WEBSITE SECTIONS */
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #142b49;
+    font-size: 30px;
+}
+
+/* HOMEPAGE */
+
+#home {
+    background-color: #f2f5f8;
+    padding: 110px 10%;
+}
+
+#home h2 {
+    font-size: 42px;
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+#home p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* LINKS AND BUTTONS */
+
+#home a,
+#contact a {
+    display: inline-block;
+    background-color: #142b49;
+    color: white;
+    padding: 12px 25px;
+    margin: 8px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+#home a:hover,
+#contact a:hover {
+    background-color: #b99b5e;
+}
+
+/* SERVICES */
+
+#services {
+    background-color: #f7f8fa;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #142b49;
+    color: white;
+    text-align: center;
+    padding: 20px;
+} 
+
+#home img {
+    width: 80%;
+    max-width: 850px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 35px;
+}
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.gallery-item {
+    background-color: #f2f5f8;
+    padding-bottom: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.gallery-item h3 {
+    color: #142b49;
+    padding: 0 10px;
+}
+
+/* Make the gallery fit smaller screens */
+
+@media (max-width: 700px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+}
+#about {
+    background-color: #ffffff;
+    max-width: 1100px;
+    margin: auto;
+}
+
+#about p {
+    max-width: 850px;
+    margin: 20px auto;
+    font-size: 17px;
+    line-height: 1.9;
+}
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background-color: #f2f5f8;
+    padding: 30px 20px;
+    border-radius: 8px;
+    border-bottom: 3px solid #b99b5e;
+}
+
+.service-card h3 {
+    color: #142b49;
+    font-size: 20px;
+}
+
+.service-card p {
+    color: #526071;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+}
+.testimonial-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.testimonial-card {
+    background-color: #f2f5f8;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 4px solid #b99b5e;
+}
+
+.testimonial-card p {
+    font-style: italic;
+    color: #526071;
+}
+
+.testimonial-card h3 {
+    color: #142b49;
+}
+
+@media (max-width: 700px) {
+    .testimonial-container {
+        grid-template-columns: 1fr;
+    }
+}
+.testimonial-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+@media (max-width: 700px) {
+    .testimonial-container {
+        grid-template-columns: 1fr;
+    }
+}
+.contact-details {
+    margin: 30px 0;
+}
+
+#contact form {
+    max-width: 600px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d5dce5;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+#contact textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+#contact button {
+    background-color: #142b49;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background-color: #b99b5e;
+}
+
+/* Mobile-friendly design */
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    #contact form {
+        width: 100%;
+    }
+
+    section {
+        padding: 35px 15px;
+    }
+
+}
